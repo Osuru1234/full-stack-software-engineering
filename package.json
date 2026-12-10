@@ -1,0 +1,16 @@
+{
+  "name": "full-stack-software-engineering",
+  "version": "1.0.0",
+  "description": "Week 0 cohort introduction",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
