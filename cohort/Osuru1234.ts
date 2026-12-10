@@ -6,7 +6,7 @@ interface CohortMember {
   githubUrl?: string;
 }
 
-const me: CohortMember = {
+const  CohortMember = {
   name: "Augustine Osuru Elia",
   location: "Kakuma, Turkana County, Kenya",
   goals: [
@@ -23,4 +23,4 @@ function introduce(member: CohortMember): string {
   return `I'm ${member.name} from ${member.location}, and I want to ${goalList}.`;
 }
 
-console.log(introduce(me));
+console.log(introduce(CohortMember));
