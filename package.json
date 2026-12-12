@@ -4,13 +4,23 @@
   "description": "Week 0 cohort introduction",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"No tests specified\""
+    "test": "echo \"No tests specified\"",
+    "build": "tsc",
+    "start": "node dist/main.js"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
   },
   "allowScripts": {
     "esbuild@0.28.2": true
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/platform-express": "^12.6.3",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
   }
 }
